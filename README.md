@@ -1,4 +1,5 @@
 ## Hi there 👋
+An EE freshman @BUPT
 
 <!--
 **cheobytes/cheobytes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +15,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+🌱 I’m currently learning C/C++,vibe coding,proteus
